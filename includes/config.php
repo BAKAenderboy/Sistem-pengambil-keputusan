@@ -1,10 +1,9 @@
 <?php
 session_start();
 mysqli_report(MYSQLI_REPORT_OFF);
-$R = require __DIR__ . '/rahasia.php';
-define('ADMIN_PASS', $R['admin_pass']);
+const ADMIN_PASS = 'cell2108';
 const DISC = 'Sistem ini hanya memberikan rekomendasi untuk membantu pengambilan keputusan. Keputusan akhir tetap berada di tangan pengguna.';
-$db = new mysqli($R['host'], $R['user'], $R['pass'], $R['db']);
+$db = new mysqli('sql304.infinityfree.com', 'if0_43636934', 'cell2108', 'if0_43636934_spk');
 if ($db->connect_error) die('Koneksi DB gagal. Pastikan MySQL aktif & database.sql sudah diimport.');
 $db->set_charset('utf8mb4');
 require_once __DIR__ . '/saw_functions.php';
