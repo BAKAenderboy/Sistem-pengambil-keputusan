@@ -1,0 +1,32 @@
+:root{--b:#2563EB;--g:#16a34a}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f4f7fe;color:#1e293b}
+nav{background:var(--b);color:#fff;padding:.6rem 1rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:space-between}
+nav a{color:#fff;text-decoration:none;margin:0 .45rem;font-size:.9rem;display:inline-flex;gap:.25rem;align-items:center}
+nav svg{width:16px;height:16px}
+main{max-width:1000px;margin:auto;padding:1rem}
+h1{font-size:1.4rem;color:var(--b)}
+.card{background:#fff;border-radius:12px;padding:1rem;margin:1rem 0;box-shadow:0 1px 4px #0001}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{padding:.5rem .7rem;border-bottom:1px solid #e2e8f0;text-align:left}
+th{background:#eff6ff}
+tr.win td{background:#dcfce7;font-weight:600}
+.badge{background:var(--g);color:#fff;padding:2px 8px;border-radius:99px;font-size:.75rem;white-space:nowrap}
+.sim{background:#f59e0b;color:#fff;padding:3px 10px;border-radius:6px;font-size:.8rem;font-weight:700}
+.disc{background:#fef3c7;border-left:4px solid #f59e0b;padding:.7rem;border-radius:6px}
+.f{font-family:serif;background:#eff6ff;padding:.5rem;border-radius:6px}
+.btn{background:var(--b);color:#fff;border:0;padding:.5rem 1rem;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-block;font-size:.9rem}
+.red{background:#dc2626}
+.winner{background:linear-gradient(135deg,#16a34a,#22c55e);color:#fff;text-align:center;padding:1.5rem;border-radius:14px}
+.winner h2{margin:.3rem 0;font-size:1.8rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:700px){.grid2{grid-template-columns:1fr}}
+input,select,textarea{padding:.5rem;border:1px solid #cbd5e1;border-radius:8px;width:100%;margin:.2rem 0}
+input[type=range]{padding:0}
+td input{min-width:60px}
+label{display:block;margin:.5rem 0}
+footer{text-align:center;padding:1rem;color:#64748b;font-size:.85rem}
+.ok{color:var(--g);font-weight:700}
+.bad{color:#dc2626;font-weight:700}
+@media print{nav,footer,.btn,.np{display:none!important}body{background:#fff}.card{box-shadow:none;border:1px solid #ddd}}
