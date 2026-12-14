@@ -1,19 +1,3 @@
--- =====================================================================
--- SPK Pemilihan Platform Belajar Coding untuk Pemula (Metode SAW)
--- Mata Kuliah SPK EAF602433 - Kelompok 5, Kelas A PTI
--- Universitas Negeri Gorontalo 2026
---
--- Cara pakai (XAMPP/lokal): phpMyAdmin > Import > pilih file ini.
--- Hosting gratis (mis. InfinityFree): buat database lewat panel, hapus
--- 2 baris CREATE DATABASE & USE di bawah, lalu import ke database tersebut.
---
--- Catatan data:
---  * Bobot: kuesioner 37 responden (mahasiswa TI semester 1-5), 3 desimal, total = 1.000
---  * Nilai Xij: DATA SIMULASI dari rubrik penilaian 1-5 (bukan kuesioner per platform)
---  * Hasil yang diharapkan: freeCodeCamp 0.840 > Dicoding 0.790 > Codecademy 0.693
---                           > W3Schools 0.541 > Coursera 0.481
--- =====================================================================
-
 CREATE DATABASE IF NOT EXISTS spk_platform_coding CHARACTER SET utf8mb4;
 USE spk_platform_coding;
 
